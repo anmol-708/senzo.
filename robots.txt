@@ -1,7 +1,0 @@
-
-User-agent: *
-Allow: /
-Allow: /privacy.html
-Allow: /services.html
-
-Sitemap: https://senzo-reedem.netlify.app/sitemap.xml
